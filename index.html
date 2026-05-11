@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Karri Varun Sri Teja | Portfolio</title>
+
+  <meta name="description" content="Portfolio of Karri Varun Sri Teja, Computer Science student and MERN stack developer.">
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+  <nav class="navbar">
+    <h2 class="logo">Varun<span>.</span></h2>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <p class="tag">Computer Science Student</p>
+
+    <h1>Hi, I'm <span>Karri Varun Sri Teja</span></h1>
+
+    <h3>MERN Stack Developer</h3>
+
+    <p>
+      Second-year Computer Science student at SRM University AP with CGPA 8.5.
+      Skilled in C, C++, Python, and JavaScript with experience in building
+      responsive web applications.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+  </div>
+
+  <div class="hero-card glass">
+    <div class="profile-image">
+      <img src="profile.jpeg" alt="Karri Varun Sri Teja Photo">
+    </div>
+
+    <h2>Karri Varun Sri Teja</h2>
+    <p>MERN • DBMS • Web Dev</p>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2 class="section-title">About Me</h2>
+
+  <div class="about-box glass">
+    <p>
+      I am Karri Varun Sri Teja, a second-year Computer Science Engineering student
+      at SRM University AP. I am interested in full-stack web development, database
+      management, and problem solving. I enjoy building clean, responsive, and
+      user-friendly websites using HTML, CSS, JavaScript, React, Node.js, and SQL.
+    </p>
+
+    <p>
+      I have worked on projects such as Village Connect, Hotel Management System,
+      and Event Portal, where I learned how to design web pages, manage data, and
+      create practical software solutions. My goal is to improve my technical skills,
+      contribute to real-world projects, and become a strong software developer.
+    </p>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-grid">
+    <div class="skill-card glass">C</div>
+    <div class="skill-card glass">C++</div>
+    <div class="skill-card glass">Python</div>
+    <div class="skill-card glass">JavaScript</div>
+    <div class="skill-card glass">HTML</div>
+    <div class="skill-card glass">CSS</div>
+    <div class="skill-card glass">React</div>
+    <div class="skill-card glass">Node.js</div>
+    <div class="skill-card glass">SQL</div>
+    <div class="skill-card glass">DBMS</div>
+    <div class="skill-card glass">Git</div>
+    <div class="skill-card glass">GitHub</div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-grid">
+    <div class="project-card glass">
+      <h3>Village Connect</h3>
+      <p>
+        Platform connecting rural communities with essential services through a
+        simple and user-friendly interface.
+      </p>
+    </div>
+
+    <div class="project-card glass">
+      <h3>Hotel Management System</h3>
+      <p>
+        DBMS-based project for managing hotel booking, customers, rooms,
+        check-in, and check-out details.
+      </p>
+    </div>
+
+    <div class="project-card glass">
+      <h3>Event Portal</h3>
+      <p>
+        Web portal for event browsing, user registration, booking, and event
+        management features.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="resume" class="section">
+  <h2 class="section-title">Resume</h2>
+
+  <div class="timeline">
+    <div class="timeline-item glass">
+      <h3>B.Tech CSE</h3>
+      <p>SRM University AP | 2024 - 2028 | CGPA: 8.5</p>
+    </div>
+
+    <div class="timeline-item glass">
+      <h3>Intermediate</h3>
+      <p>Tirumala Junior College | 95%</p>
+    </div>
+
+    <div class="timeline-item glass">
+      <h3>SSC</h3>
+      <p>Sri Chaitanya School | 89.5%</p>
+    </div>
+  </div>
+
+  <div class="resume-buttons">
+    <a href="resume.pdf" target="_blank" class="btn secondary">👁 View Resume</a>
+    <a href="resume.pdf" download class="btn primary">⬇ Download Resume</a>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2 class="section-title">Contact Me</h2>
+
+  <div class="contact-info glass">
+    <p><strong>Email:</strong> kvarun97823@gmail.com</p>
+    <p><strong>Phone:</strong> +91 9782399777</p>
+  </div>
+
+  <form class="contact-form glass" id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required />
+    <input type="email" id="email" placeholder="Your Email" required />
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn primary">Send Message</button>
+    <p id="formMessage"></p>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Karri Varun Sri Teja. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
